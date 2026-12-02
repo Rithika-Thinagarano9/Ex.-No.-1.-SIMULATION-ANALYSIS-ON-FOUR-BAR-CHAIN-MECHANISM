@@ -25,7 +25,7 @@
 ###   3. With B as centre, BC = AD = 80mm draw an arc 
 ###   4. With D as centre, CD = 80 mm draw another arc 
 ###   5. Join BC and DC 
-
+### simulation done using virtual labs
 ## Output:
 <img width="1145" height="728" alt="Screenshot 2026-12-02 152420" src="https://github.com/user-attachments/assets/00fcc5e6-3e08-4e6b-b1df-62602c0053e7" />
 <img width="1145" height="570" alt="Screenshot 2026-12-02 152455" src="https://github.com/user-attachments/assets/b785fb37-be74-4ee4-9015-387a25dfe983" />
